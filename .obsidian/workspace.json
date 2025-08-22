@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "df7dbde507c98ca0",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f5673c70d8a1de7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "930cd81e9ef83c9f",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      },
+      {
+        "id": "1dfdd732ad593aa9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f4e74f5f9f45c7d7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c66823296247556f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3ececcdf657b2a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75fdc0e515ee8a6d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6fa2314167a89ff7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a24261774f22c121",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cfd47ee40cbc1f98",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffc7ceb3822c84a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f149fc89461bd94",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "143eb868d22c0225",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b9564b5809c7b476",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d79eb5bf3ac0bd61",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "75fdc0e515ee8a6d",
+  "lastOpenFiles": [
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709212636.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709212611.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709212605.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709212536.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709210323.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709210714.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709210232.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709210011.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709205816.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709204900.png",
+    "FC  Tech Week IA for Dev 9/Imagens/Pasted image 20250709192238.png",
+    "FC  Tech Week IA for Dev 9/Aula 3/05. Twelve Factor.md",
+    "FC  Tech Week IA for Dev 9/Aula 3/04. Evaluation.md",
+    "FC  Tech Week IA for Dev 9/Aula 3/03. Design Patterns.md",
+    "FC  Tech Week IA for Dev 9/Aula 3/02.1 Google ADK.md",
+    "FC  Tech Week IA for Dev 9/Aula 3/02. Agentes de IA.md",
+    "FC  Tech Week IA for Dev 9/Aula 3/01. RAG.md",
+    "FC  Tech Week IA for Dev 9/Aula 2/04. RAG.md",
+    "FC  Tech Week IA for Dev 9/Aula 2/03. MCP.md",
+    "FC  Tech Week IA for Dev 9/Aula 2/02. PRPs.md",
+    "FC  Tech Week IA for Dev 9/Aula 2/01. Planos de Ação, Documentação e Contexto.md",
+    "FC  Tech Week IA for Dev 9/Aula 1/Workflow de desenvolvimento.md",
+    "FC  Tech Week IA for Dev 9/Aula 1/Prompt Engineering.md",
+    "FC  Tech Week IA for Dev 9/Aula 1/Context Engineering.md",
+    "FC  Tech Week IA for Dev 9/Aula 1/Aula.md",
+    "FC  Tech Week IA for Dev 9/Aula 1/07.07.25 - Aula 1.md",
+    "FC  Tech Week IA for Dev 9/Imagens",
+    "FC  Tech Week IA for Dev 9/Ementa.md",
+    "FC  Tech Week IA for Dev 9/Aula 3",
+    "FC  Tech Week IA for Dev 9/Aula 2",
+    "FC  Tech Week IA for Dev 9/Aula 1",
+    "FC  Tech Week IA for Dev 9",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/05. Twelve Factor.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/04. Evaluation.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/03. Design Patterns.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/02.1 Google ADK.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/02. Agentes de IA.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3/01. RAG.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 2/04. RAG.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 2/03. MCP.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 2/01. Planos de Ação, Documentação e Contexto.md",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Imagens",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 3",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 2",
+    "fc_tech_week/FC  Tech Week IA for Dev 9/Aula 1",
+    "fc_tech_week/FC  Tech Week IA for Dev 9"
+  ]
+}

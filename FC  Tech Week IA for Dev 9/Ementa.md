@@ -1,0 +1,24 @@
+Agenda:
+- Ponto de partida em IA para devs
+- Arquitetura de software na era da IA
+- Context Engineering
+- Prompt Engineering
+- Workflow para desenvolvimento na prática
+	- Cursor vs widsurf vs Claude Code vs Gemini CLI
+	- Planos de Ação
+	- PRPs e Metaprompts para research, planejamento e gerenciamento de tarefas
+	- Destaque especial ao Claude Code e ao Gemini CLI com suas novidade incríveis
+- MCP como ferramenta
+- Desenvolvimento de Servidores MCP próprios com Stdio e Streamable HTTP
+- RAG (Retrieval-Augumented Generation)
+- Bando de dados vetoriais e sua importância (ex.: Pinecone)
+- Agentes de IA de verdade
+- Diferença entre agentes e automações
+- Aplicações multi-agentes
+- Frameworks para desenvolvimento de agentes: ADK e LangGraph
+- Design Patterns
+- 12 Factors Agents e Boas Práticas
+- Guardrails para minimizar riscos de diversos tipos
+- Evaluation para garantir comportamento adequado dos agentes
+
+- 
